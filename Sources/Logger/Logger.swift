@@ -15,4 +15,8 @@ public struct Logger {
             print("Logger\t\(msg)")
         }
     }
+    
+    public func login(_ user: User) {
+        print("login name: \(user.name ?? "nil"), password: \(user.password ?? "nil")")
+    }
 }
